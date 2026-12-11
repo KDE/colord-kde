@@ -46,6 +46,7 @@ target_link_libraries(kcm_colord
     Qt::Qml
     KF6::KCMUtilsQuick
     KF6::I18n
-    KF6::KCMUtils
+    Qt::Gui
+    KF6::WidgetsAddons
     PkgConfig::LCMS2
 )
